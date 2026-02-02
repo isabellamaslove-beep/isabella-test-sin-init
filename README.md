@@ -1,0 +1,1 @@
+Este es un README de prueba sin saltos para el repositorio limpio creado sin auto init.
